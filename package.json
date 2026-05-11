@@ -1,0 +1,32 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [
+    "nodejs",
+    "test"
+  ],
+  "homepage": "https://github.com/vntai240398-design/nodejs_log#readme",
+  "bugs": {
+    "url": "https://github.com/vntai240398-design/nodejs_log/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vntai240398-design/nodejs_log.git"
+  },
+  "license": "ISC",
+  "author": "taivo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+   "start": "nodemon index.js",
+   "debug": "nodemon --inspect index.js" ,
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
